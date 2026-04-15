@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mentes Inquebráveis - O guia prático de resiliência mental baseado em neurociência usado por CEOs, atletas olímpicos e empreendedores.">
+  <title>Mentes Inquebráveis • Dr. Lucas Benevides</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="src/css/style.css">
+
+  <link rel="icon" href="src/images/logo-white.png">
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 left-0 right-0 bg-slate-950/90 backdrop-blur-lg border-b border-slate-800 z-50">
+    <div class="max-w-screen-2xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="src/images/logo-white.png" alt="Logo" class="h-9">
+        <span class="text-2xl font-bold tracking-tight">Mentes Inquebráveis</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="#pilares" class="hover:text-blue-400 transition">Pilares</a>
+        <a href="#depoimentos" class="hover:text-blue-400 transition">Depoimentos</a>
+        <a href="#autor" class="hover:text-blue-400 transition">Autor</a>
+        <a href="#bonus" class="hover:text-blue-400 transition">Bônus</a>
+      </div>
+      <a href="#comprar" class="bg-amber-400 hover:bg-amber-300 transition text-slate-950 font-bold px-8 py-3 rounded-2xl flex items-center gap-2">
+        <i class="fas fa-cart-shopping"></i>
+        <span>Quero o Ebook</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="min-h-screen pt-24 pb-16 relative overflow-hidden" id="home">
+    <div class="absolute inset-0 bg-[url('src/images/hero-bg.jpg')] bg-cover bg-center opacity-40"></div>
+    <div class="max-w-screen-2xl mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center min-h-[calc(100vh-96px)]">
+      <div class="space-y-8">
+        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-5 py-2 rounded-3xl text-sm">
+          <span class="text-amber-400">⭐ Bestseller #1</span>
+          <span class="text-slate-400">•</span>
+          <span>4,9 ★★★★★ (3.412 avaliações)</span>
+        </div>
+
+        <h1 class="text-6xl md:text-7xl font-bold leading-none tracking-tighter">
+          Mentes<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-amber-300">Inquebráveis</span>
+        </h1>
+        <p class="text-2xl text-slate-300 max-w-lg">
+          Como construir resiliência mental de elite em um mundo caótico
+        </p>
+        <p class="text-lg text-slate-400">Dr. Lucas Benevides • Ex-psicólogo da Seleção Brasileira de Vôlei</p>
+
+        <div class="flex items-center gap-4">
+          <a href="#comprar" class="bg-amber-400 text-slate-950 font-bold text-xl px-10 py-5 rounded-3xl hover:scale-105 transition flex items-center gap-3">
+            Garantir por <span class="text-3xl">R$ 39,90</span>
+          </a>
+          <div class="text-sm">
+            De <span class="line-through text-slate-400">R$ 67,00</span><br>
+            <span class="text-emerald-400 font-semibold">Apenas hoje • Acesso imediato</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-8 text-sm">
+          <div>📱 Kindle + PDF + EPUB</div>
+          <div>📖 312 páginas</div>
+          <div>🔥 +12.400 leitores</div>
+        </div>
+      </div>
+
+      <!-- Mockup do Ebook -->
+      <div class="flex justify-center">
+        <div class="relative w-80 rotate-6 hover:rotate-0 transition duration-700 shadow-2xl">
+          <img src="src/images/ebook-mockup.png" alt="Mockup do Ebook" class="rounded-3xl border-8 border-slate-800 shadow-2xl">
+          <div class="absolute -top-4 -right-4 bg-amber-400 text-slate-950 text-xs font-bold px-6 py-2 rounded-2xl rotate-12">BESTSELLER</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA + SOLUÇÃO -->
+  <section class="py-20 bg-slate-900">
+    <div class="max-w-screen-2xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">Você sente que o mundo está te quebrando?</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-slate-800 p-8 rounded-3xl">Burnout • Ansiedade • Procrastinação • Foco zerado • Sono ruim</div>
+        <div class="bg-slate-800 p-8 rounded-3xl text-center text-2xl font-semibold flex items-center justify-center">→</div>
+        <div class="bg-gradient-to-br from-blue-600 to-amber-400 text-slate-950 p-8 rounded-3xl">
+          <strong>Mentes Inquebráveis</strong><br>
+          O sistema de 7 pilares que já transformou mais de 12 mil mentes
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 PILARES -->
+  <section id="pilares" class="py-24 bg-slate-950">
+    <div class="max-w-screen-2xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-4">Os 7 Pilares da Mente Inquebrável</h2>
+      <p class="text-center text-slate-400 mb-16">Protocolos práticos testados em CEOs, atletas olímpicos e empreendedores</p>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="pillars-grid">
+        <!-- JS vai preencher com os 7 pilares (ver script.js) -->
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section id="depoimentos" class="py-24 bg-slate-900">
+    <div class="max-w-screen-2xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16">O que os leitores estão dizendo</h2>
+      <div class="grid md:grid-cols-3 gap-8" id="testimonials-grid">
+        <!-- Preenchido via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- AUTOR -->
+  <section id="autor" class="py-24 bg-slate-950">
+    <div class="max-w-screen-2xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+      <div class="md:col-span-5">
+        <img src="src/images/author.jpg" alt="Dr. Lucas Benevides" class="rounded-3xl w-full shadow-2xl">
+      </div>
+      <div class="md:col-span-7 space-y-6">
+        <h2 class="text-5xl font-bold">Dr. Lucas Benevides</h2>
+        <p class="text-xl text-slate-300">Ex-psicólogo da Seleção Brasileira de Vôlei • Mestre em Neurociência do Estresse (Universidade de Melbourne)</p>
+        <p class="text-slate-400 leading-relaxed">Depois de passar por burnout severo em 2023, Lucas criou o sistema que hoje está ajudando milhares de brasileiros a construir uma mente blindada.</p>
+        <div class="flex gap-4 text-sm">
+          <div class="bg-white/10 px-6 py-4 rounded-2xl">6 anos na Seleção Brasileira</div>
+          <div class="bg-white/10 px-6 py-4 rounded-2xl">Consultor de Ambev, Nubank e iFood</div>
+          <div class="bg-white/10 px-6 py-4 rounded-2xl">+8.000 sessões clínicas</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BÔNUS -->
+  <section id="bonus" class="py-24 bg-gradient-to-b from-slate-900 to-slate-950">
+    <div class="max-w-screen-2xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-8">Bônus Exclusivos</h2>
+      <p class="text-center text-amber-400 font-medium mb-12">Valor total dos bônus: R$ 197,00</p>
+      <div class="grid md:grid-cols-5 gap-6" id="bonus-grid">
+        <!-- Preenchido via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="comprar" class="py-28 bg-gradient-to-r from-amber-400 to-blue-600 text-slate-950">
+    <div class="max-w-screen-2xl mx-auto px-6 text-center">
+      <h2 class="text-6xl font-bold mb-6">Está pronto para uma mente que ninguém consegue quebrar?</h2>
+      <p class="text-3xl mb-10">Acesso imediato • Garantia incondicional de 7 dias</p>
+      
+      <button onclick="window.location.href='https://seusite.com/checkout'" 
+              class="bg-slate-950 hover:bg-black text-amber-400 text-3xl font-bold px-16 py-8 rounded-3xl inline-flex items-center gap-4 transition">
+        <i class="fas fa-lock"></i>
+        COMPRAR AGORA POR R$ 39,90
+      </button>
+      <p class="mt-6 text-sm opacity-75">3x de R$ 13,30 sem juros • Pagamento 100% seguro</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black py-12 text-slate-500 text-center">
+    <div class="max-w-screen-2xl mx-auto px-6">
+      <p>© 2026 Editora Fluxo Mental • ASIN: B0D8K9P2X7</p>
+      <p class="text-xs mt-2">Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="src/js/script.js"></script>
+</body>
+</html>
